@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Fu Ouyang"
+  site-url: "https://owlmetrics.github.io"
+  description: "Fu Ouyang, Senior Lecturer in Economics at the University of Queensland. Research in econometrics and data science: multi-index and panel data models, causal inference, and high-dimensional methods."
+  favicon: assets/favicon.svg
+  open-graph: true
+  page-navigation: false
+  navbar:
+    title: "Fu Ouyang"
+    background: primary
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Resources
+        href: resources.qmd
+  page-footer:
+    left: "© 2026 Fu Ouyang"
+    right:
+      - icon: envelope
+        href: mailto:f.ouyang@uq.edu.au
+        aria-label: Email
+      - icon: linkedin
+        href: http://www.linkedin.com/in/fu-ouyang-8569a420b
+        aria-label: LinkedIn
+      - text: ORCID
+        href: https://orcid.org/0000-0001-5372-5206
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: false
+    title-block-style: default
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    html-math-method: mathjax

@@ -1,0 +1,39 @@
+---
+title: "Fu Ouyang"
+pagetitle: "Fu Ouyang"
+description: "Senior Lecturer in Economics, University of Queensland. Econometrics and data science."
+---
+
+
+<div class="quick-links">
+<a href="mailto:f.ouyang@uq.edu.au"><i class="bi bi-envelope"></i>Email</a>
+<a href="https://about.uq.edu.au/experts/21150"><i class="bi bi-person-badge"></i>UQ Experts</a>
+<a href="https://orcid.org/0000-0001-5372-5206"><i class="bi bi-journal-text"></i>ORCID</a>
+<a href="http://www.linkedin.com/in/fu-ouyang-8569a420b"><i class="bi bi-linkedin"></i>LinkedIn</a>
+</div>
+
+Welcome to my website! I am a senior lecturer in Economics at the [University of Queensland](https://www.uq.edu.au/) (UQ) in Brisbane, Australia. I obtained a PhD in Economics from [Duke University](https://duke.edu/) in 2017 and joined UQ in 2018. You can view my profile on my [UQ Experts](https://about.uq.edu.au/experts/21150) page or via my [ORCID](https://orcid.org/0000-0001-5372-5206).
+
+### Research and Teaching Interests
+
+My main research and teaching interests lie in econometrics and data science, focusing on robust identification and estimation of multi-index and panel data models, causal inference methods, and dimension reduction techniques for managing high-dimensional data. I am actively developing methods for high-dimensional inference and exploring the intersection of econometrics and machine learning. In addition to my theoretical work, I apply these methods to real-world issues in areas such as health and financial economics.
+
+### Contact Information
+
+::: {.contact}
+**Mailing Address:**
+
+::: {.address}
+Room 532A, Colin Clark Building (39),\
+Blair Drive,\
+St Lucia, Brisbane, QLD 4067, Australia
+:::
+
+**Office:** Room 532A, Colin Clark Building (39)
+
+**Email:** [f.ouyang@uq.edu.au](mailto:f.ouyang@uq.edu.au) or [fu.ouyang.ac@gmail.com](mailto:fu.ouyang.ac@gmail.com)
+
+**Mobile Phone:** (+61) 0451 478 622 (Australia), (+86) 176 9567 7186 (China)
+
+**Social Media:** [LinkedIn](http://www.linkedin.com/in/fu-ouyang-8569a420b)
+:::

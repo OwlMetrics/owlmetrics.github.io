@@ -1,0 +1,95 @@
+/*-- scss:defaults --*/
+// Palette taken from the original Google Sites theme
+$navy:        #073763;   // page titles, nav bar
+$link:        #0b5394;   // links
+$ink:         #1c1c1c;   // body text
+$paper:       #f2f2f2;   // page background
+$rule:        #8a8a8a;
+
+$primary:            $navy;
+$body-bg:            $paper;
+$body-color:         $ink;
+$link-color:         $link;
+$navbar-bg:          $navy;
+$navbar-fg:          #f9f9f9;
+$navbar-hl:          #ffffff;
+$footer-bg:          $paper;
+$footer-fg:          #555;
+
+$font-family-sans-serif: "Lato", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family:   "PT Serif", Georgia, serif;
+$font-size-root:         17px;
+$line-height-base:       1.75;
+$headings-color:         $ink;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:wght@400;700&display=swap');
+
+// Readable measure (the Google Site ran text across ~1300px)
+main.content, #quarto-content main { max-width: 860px; margin-left: auto; margin-right: auto; }
+.page-columns .content { grid-column: body-start-outset / body-end-outset; }
+
+// Navbar
+.navbar { padding-top: .35rem; padding-bottom: .35rem; box-shadow: 0 1px 3px rgba(0,0,0,.18); }
+.navbar-brand .navbar-title { font-family: "Lato", sans-serif; font-size: 1.35rem; letter-spacing: .01em; }
+.navbar .nav-link { font-size: 1rem; }
+.navbar .nav-link.active { font-weight: 700; }
+
+// Page title, as on the Google Site: centered PT Serif in navy
+#title-block-header .title, .page-title {
+  font-family: "PT Serif", serif; font-weight: 700; color: $navy;
+  text-align: center; font-size: 2.5rem; margin: 3rem 0 0;
+}
+#title-block-header { margin-bottom: 1.6rem; }
+#title-block-header .title { margin-bottom: 0 !important; }
+#title-block-header .quarto-title { border: 0; }
+// Centered, underlined section headings (Research page)
+h2.sec { text-align: center; font-size: 1.45rem; text-decoration: underline;
+  text-underline-offset: .3em; text-decoration-thickness: 1px; margin: 2.8rem 0 1.4rem; border: 0; }
+h3 { font-size: 1.25rem; font-weight: 700; margin-top: 2rem; }
+
+a { text-underline-offset: .15em; }
+strong { font-weight: 700; }
+
+// Home: quick-link row
+.quick-links { text-align: center; margin: 0 0 2.4rem; font-size: .95rem; }
+.quick-links a { display: inline-block; margin: .2rem .35rem; padding: .25rem .85rem;
+  border: 1px solid rgba($navy,.35); border-radius: 999px; color: $navy; text-decoration: none; }
+.quick-links a:hover { background: $navy; color: #fff; }
+.quick-links .bi { margin-right: .3rem; }
+
+.contact p { margin-bottom: .35rem; }
+.address { line-height: 1.6; margin-bottom: 1rem; }
+
+// Collapsible items (Google Sites "collapsible group")
+details.collapse-item { border-bottom: 1px solid $rule; }
+details.collapse-item > summary {
+  list-style: none; cursor: pointer; position: relative;
+  padding: .9rem 2.2rem .9rem .2rem; font-size: .97rem; color: $ink;
+}
+details.collapse-item > summary::-webkit-details-marker { display: none; }
+details.collapse-item > summary::after {
+  content: ""; position: absolute; right: .6rem; top: 1.25rem; width: .55rem; height: .55rem;
+  border-right: 2px solid #666; border-bottom: 2px solid #666; transform: rotate(45deg);
+  transition: transform .2s ease;
+}
+details.collapse-item[open] > summary::after { transform: rotate(-135deg); top: 1.5rem; }
+details.collapse-item > summary:hover { background: rgba($navy,.04); }
+details.collapse-item .collapse-body { padding: .1rem .2rem 1.1rem 1.6rem; font-size: .95rem; }
+details.collapse-item .collapse-body p { margin-bottom: .55rem; text-align: justify; hyphens: auto; }
+details.collapse-item .collapse-body ul { padding-left: 1.1rem; }
+
+// Heading-style summaries (Teaching, Resources)
+details.collapse-item.heading > summary {
+  font-family: "PT Serif", serif; font-weight: 700; color: $navy; font-size: 1.05rem;
+}
+
+// Publication-style lists
+ol.pubs { padding-left: 1.4rem; }
+ol.pubs > li { margin-bottom: .55rem; }
+.pub-num { display: inline-block; min-width: 1.4rem; }
+
+footer.footer { font-size: .85rem; border-top: 1px solid #ddd; }
+
+// Keep the page description for search engines/link previews, not on the page
+#title-block-header .description, #title-block-header .quarto-title-meta { display: none; }

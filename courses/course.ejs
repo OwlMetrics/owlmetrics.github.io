@@ -1,0 +1,12 @@
+<div class="paper-list">
+<% for (const item of items) { const uid = 'desc-' + Math.random().toString(36).slice(2, 9); %>
+<article class="paper course" <%= metadataAttrs(item) %>>
+<div class="paper-title"><% if (item.url) { %><a href="<%= item.url %>"><%= item.code %> <%= item.title %></a><% } else { %><%= item.code %> <%= item.title %><% } %></div>
+<div class="paper-authors"><%= [item.level, item.institution, item.years].filter(Boolean).join(' · ') %></div>
+<div class="paper-venue"><% if (item.enrollment) { %>Enrollment <%= item.enrollment %><% } %><% if (item.enrollment && item.evaluation) { %> · <% } %><% if (item.evaluation) { %>Student evaluation (out of 5): <%= item.evaluation %><% } %></div>
+<% if (item.note) { %><div class="course-note"><%= item.note %></div><% } %>
+<div class="paper-links"><% if (item.url) { %><a class="pill" href="<%= item.url %>">Course profile</a><% } %><% if (item.description) { %><button type="button" class="pill pill-toggle" aria-expanded="false" aria-controls="<%= uid %>">Description</button><% } %></div>
+<% if (item.description) { %><div class="paper-abstract" id="<%= uid %>" hidden><%= item.description %></div><% } %>
+</article>
+<% } %>
+</div>

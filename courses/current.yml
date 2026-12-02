@@ -1,0 +1,22 @@
+# Current courses. Fields: code, title, level, institution, years, enrollment,
+#   evaluation (student evaluation, out of 5), note (optional), url, description
+- code: "ECON7320"
+  title: "Advanced Microeconometrics"
+  level: "Graduate"
+  institution: "University of Queensland"
+  years: "2023–present"
+  enrollment: "15–30"
+  evaluation: "4.8 (2023), 4.8 (2024), 4.6 (2025)"
+  note: "Before 2025, this course was co-badged with UQ's economics honors econometrics course ECON6300."
+  url: https://programs-courses.uq.edu.au/course.html?course_code=ECON7320
+  description: "This course provides a rigorous foundation in advanced econometric methods essential for analyzing non-experimental microeconomic data. Designed for graduate students, the curriculum bridges theoretical econometrics and empirical research by emphasizing the identification and estimation of causal relationships. Students explore workhorse microeconometric methods, including M-estimation, IV and GMM, panel data analysis, quantile regression, and nonparametric estimation, as well as hypothesis testing and simulation-based methods. The syllabus also integrates modern big data and machine learning techniques tailored for econometric applications. By combining theoretical rigor with practical applications using statistical software, the course equips students to critically evaluate the contemporary empirical literature and conduct independent research."
+
+- code: "ECON7310"
+  title: "Elements of Econometrics"
+  level: "Graduate"
+  institution: "University of Queensland"
+  years: "2018–present"
+  enrollment: "250–300"
+  evaluation: "4.3 (2023), 4.4 (2024), 4.3 (2025)"
+  url: https://programs-courses.uq.edu.au/course.html?course_code=ECON7310
+  description: "This course provides a comprehensive introduction to the statistical and mathematical techniques required for rigorous empirical economic research. Designed as an introductory course to econometrics, the curriculum centers on the multiple linear regression model as the primary framework for analyzing economic data. Students explore the core theory of linear regression, including hypothesis testing and model specification, while systematically addressing common data challenges such as heteroscedasticity, autocorrelation, and endogeneity. Building on these foundations, the course introduces essential methods including instrumental variables, panel data regression, binary choice models, natural experiments, and time series analysis. By integrating theoretical rigor with applications using real-world data, students develop the proficiency needed to execute independent empirical projects, interpret complex statistical results, and critically evaluate the quantitative evidence presented in contemporary economic literature."

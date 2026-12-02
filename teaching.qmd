@@ -2,54 +2,37 @@
 title: "Teaching"
 pagetitle: "Teaching | Fu Ouyang"
 description: "Courses taught by Fu Ouyang at the University of Queensland and elsewhere."
+listing:
+  - id: current-courses
+    contents: courses/current.yml
+    template: courses/course.ejs
+    sort: false
+  - id: previous-courses
+    contents: courses/previous.yml
+    template: courses/course.ejs
+    sort: false
 ---
 
+<!-- Courses live in courses/current.yml and courses/previous.yml.
+     Earlier teaching is the short list at the bottom of this file. -->
 
-<details class="collapse-item heading">
-<summary>ECON7320 Advanced Microeconometrics</summary>
-<div class="collapse-body">
+<h2 class="sec">Current Courses</h2>
 
-- **2023-Present**
-- **Course description:** This course provides a rigorous foundation in advanced econometric methods essential for analyzing non-experimental microeconomic data. Designed for graduate students, the curriculum bridges theoretical econometrics and empirical research by emphasizing the identification and estimation of causal relationships. Students explore workhorse microeconometric methods, including M-estimation, IV and GMM, panel data analysis, quantile regression, and nonparametric estimation, as well as hypothesis testing and simulation-based methods. The syllabus also integrates modern big data and machine learning techniques tailored for econometric applications. By combining theoretical rigor with practical applications using statistical software, the course equips students to critically evaluate the contemporary empirical literature and conduct independent research.
-- **Enrollment:** 15-30
-- **Teaching evaluation:** 4.8/5 (2023), 4.8/5 (2024), 4.6/5 (2025).
-- Before 2025, this course was co-badged with UQ's economics honors econometrics course ECON6300.
+::: {#current-courses}
+:::
 
+<h2 class="sec">Previous Courses</h2>
+
+::: {#previous-courses}
+:::
+
+::: {.earlier}
+### Earlier teaching
+
+<div class="earlier-list">
+<div class="yr">2019</div><div class="crs">ECON3350/7350 Applied Econometrics for Macroeconomics and Finance</div><div class="inst">University of Queensland</div>
+<div class="yr">2019</div><div class="crs">ECON3370/7371 Econometrics of Panel Data and Discrete Variables</div><div class="inst">University of Queensland</div>
+<div class="yr">2017–2018</div><div class="crs">Financial Econometrics</div><div class="inst">Nankai University</div>
+<div class="yr">2016</div><div class="crs">ECON 208 Introduction to Econometrics</div><div class="inst">Duke University</div>
 </div>
-</details>
-
-<details class="collapse-item heading">
-<summary>ECON7310 Elements of Econometrics</summary>
-<div class="collapse-body">
-
-- **2018-Present**
-- **Course description:** This course provides a comprehensive introduction to the statistical and mathematical techniques required for rigorous empirical economic research. Designed as an introductory course to econometrics, the curriculum centers on the multiple linear regression model as the primary framework for analyzing economic data. Students explore the core theory of linear regression, including hypothesis testing and model specification, while systematically addressing common data challenges such as heteroscedasticity, autocorrelation, and endogeneity. Building on these foundations, the course introduces essential methods including instrumental variables, panel data regression, binary choice models, natural experiments, and time series analysis. By integrating theoretical rigor with applications using real-world data, students develop the proficiency needed to execute independent empirical projects, interpret complex statistical results, and critically evaluate the quantitative evidence presented in contemporary economic literature.
-- **Enrollment:** 250-300
-- **Teaching evaluation:** 4.3/5 (2023), 4.4/5 (2024), 4.3/5 (2025)
-
-</div>
-</details>
-
-<details class="collapse-item heading">
-<summary>ECON3360 Causal Inference for Microeconometrics</summary>
-<div class="collapse-body">
-
-- **2020-2022**
-- **Course description:** This course offers advanced undergraduate students rigorous training in econometric methods for analyzing individual-level data and uncovering causal relationships. Built on the Rubin causal model and the potential outcomes framework, the curriculum centers on regression-based techniques for cross-sectional and panel data. It emphasizes the critical distinction between correlation and causation and equips students to estimate, interpret, and assess empirical models. Students are introduced to workhorse empirical methods, including Inverse Probability Weighting (IPW), Two-Way Fixed Effects (TWFE), Instrumental Variables (IV), Difference-in-Differences (DiD), Regression Discontinuity Design (RDD), and Propensity Score Matching (PSM). Core content draws on real-world data and research from fields such as labor, health, and education, preparing students to engage with contemporary applied microeconomic research and develop their own empirical ideas. Successful completion enhances both practical data-analysis proficiency and the ability to critically evaluate applied econometric work published in leading academic journals.
-- **Enrollment:** 40-70
-- **Teaching evaluation:** 4.0/5 (2020), N/A (2021), 4.4/5 (2022)
-
-</div>
-</details>
-
-<details class="collapse-item heading">
-<summary>Teaching before 2020</summary>
-<div class="collapse-body">
-
-- **2019:** ECON3350/7350 Applied Econometrics for Macroeconomics and Finance
-- **2019:** ECON3370/7371 Econometrics of Panel Data and Discrete Variables
-- **2017-2018:** Financial Econometrics [2017, 2018] (Nankai University)
-- **2016:** ECON 208 Introduction to Econometrics [2016] (Duke University)
-
-</div>
-</details>
+:::

@@ -1,0 +1,11 @@
+# Previous courses with full details. Same fields as current.yml.
+# Shorter entries for earlier teaching are listed directly in teaching.qmd.
+- code: "ECON3360"
+  title: "Causal Inference for Microeconometrics"
+  level: "Advanced undergraduate"
+  institution: "University of Queensland"
+  years: "2020–2022"
+  enrollment: "40–70"
+  evaluation: "4.0 (2020), 4.4 (2022)"
+  url: https://programs-courses.uq.edu.au/course.html?course_code=ECON3360
+  description: "This course offers advanced undergraduate students rigorous training in econometric methods for analyzing individual-level data and uncovering causal relationships. Built on the Rubin causal model and the potential outcomes framework, the curriculum centers on regression-based techniques for cross-sectional and panel data. It emphasizes the critical distinction between correlation and causation and equips students to estimate, interpret, and assess empirical models. Students are introduced to workhorse empirical methods, including Inverse Probability Weighting (IPW), Two-Way Fixed Effects (TWFE), Instrumental Variables (IV), Difference-in-Differences (DiD), Regression Discontinuity Design (RDD), and Propensity Score Matching (PSM). Core content draws on real-world data and research from fields such as labor, health, and education, preparing students to engage with contemporary applied microeconomic research and develop their own empirical ideas. Successful completion enhances both practical data-analysis proficiency and the ability to critically evaluate applied econometric work published in leading academic journals."

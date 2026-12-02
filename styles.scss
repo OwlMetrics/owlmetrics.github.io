@@ -129,3 +129,17 @@ footer.footer { font-size: .85rem; border-top: 1px solid #ddd; }
 .wip li:last-child { border-bottom: 0; }
 .wip li strong { font-family: "PT Serif", Georgia, serif; font-size: 1rem; }
 .wip .paper-who { display: block; font-size: .9rem; color: #444; }
+
+// ---- Teaching ----
+.course-note { font-size: .88rem; color: #555; font-style: italic; margin-top: .2rem; }
+.earlier { margin-top: 1.6rem; }
+.earlier h3 { font-family: "PT Serif", Georgia, serif; font-size: 1.02rem; color: $navy; margin: 0 0 .5rem; }
+.earlier-list { display: grid; grid-template-columns: 6.5rem minmax(0,1fr) auto; font-size: .92rem; }
+.earlier-list > div { padding: .45rem .75rem .45rem 0; border-top: 1px solid #dcdcdc; line-height: 1.45; }
+.earlier-list > div:nth-child(-n+3) { border-top: 0; }
+.earlier-list .yr { color: #444; white-space: nowrap; }
+.earlier-list .inst { color: #555; text-align: right; padding-right: 0; white-space: nowrap; }
+@media (max-width: 600px) {
+  .earlier-list { grid-template-columns: 5.5rem minmax(0,1fr); }
+  .earlier-list .inst { grid-column: 2; text-align: left; border-top: 0; padding-top: 0; }
+}

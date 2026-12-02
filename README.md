@@ -12,7 +12,8 @@ Source for Fu Ouyang's academic website, built with [Quarto](https://quarto.org)
 | Working papers | `papers/working-papers.yml` |
 | Paper entry template | `papers/paper.ejs` |
 | Work in progress | bottom of `research.qmd` |
-| Teaching | `teaching.qmd` |
+| Teaching page layout, earlier teaching list | `teaching.qmd` |
+| Current / previous courses | `courses/current.yml`, `courses/previous.yml` |
 | Resources | `resources.qmd` |
 | Colors, fonts, layout | `styles.scss` |
 | Navigation bar, footer, site metadata | `_quarto.yml` |

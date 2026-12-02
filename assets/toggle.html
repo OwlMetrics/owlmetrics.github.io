@@ -1,0 +1,10 @@
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('.pill-toggle');
+  if (!b) return;
+  var t = document.getElementById(b.getAttribute('aria-controls'));
+  var open = b.getAttribute('aria-expanded') === 'true';
+  b.setAttribute('aria-expanded', String(!open));
+  t.hidden = open;
+});
+</script>

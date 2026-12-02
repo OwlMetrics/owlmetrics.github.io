@@ -42,14 +42,6 @@ listing:
 
 ```{=html}
 <script>
-document.addEventListener('click', function (e) {
-  var b = e.target.closest('.pill-toggle');
-  if (!b) return;
-  var t = document.getElementById(b.getAttribute('aria-controls'));
-  var open = b.getAttribute('aria-expanded') === 'true';
-  b.setAttribute('aria-expanded', String(!open));
-  t.hidden = open;
-});
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('.research-tabs .nav-link').forEach(function (tab) {
     var pane = document.querySelector(tab.getAttribute('data-bs-target') || tab.getAttribute('href'));

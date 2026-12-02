@@ -1,6 +1,6 @@
 # Published papers, newest first. Each entry:
-#   title, url (DOI; the title links here), coauthors, journal, year,
-#   cite (volume(issue), pages; shown when the abstract is opened),
+#   title, url (DOI; the title and the "Journal" button link here), coauthors, journal, year,
+#   cite (volume(issue), pages),
 #   links (label + url), abstract
 - title: "High Dimensional Binary Choice Model with Unknown Heteroskedasticity or Instrumental Variables"
   url: https://doi.org/10.1016/j.jeconom.2025.106069

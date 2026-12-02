@@ -1,13 +1,21 @@
 project:
   type: website
   output-dir: _site
+  pre-render: scripts/stamp-date.py
 
 website:
   title: "Fu Ouyang"
   site-url: "https://owlmetrics.github.io"
   description: "Fu Ouyang, Senior Lecturer in Economics at the University of Queensland. Research in econometrics and data science: multi-index and panel data models, causal inference, and high-dimensional methods."
   favicon: assets/favicon.svg
-  open-graph: true
+  image: assets/og-card.png
+  open-graph:
+    image: assets/og-card.png
+    image-width: 1200
+    image-height: 630
+  twitter-card:
+    card-style: summary_large_image
+    image: assets/og-card.png
   page-navigation: false
   navbar:
     title: "Fu Ouyang"
@@ -22,7 +30,8 @@ website:
       - text: Resources
         href: resources.qmd
   page-footer:
-    center: "© 2026 Fu Ouyang"
+    left: "© 2026 Fu Ouyang"
+    right: "Last updated {{< var updated >}}"
 
 format:
   html:

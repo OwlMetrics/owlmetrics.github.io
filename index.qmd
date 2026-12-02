@@ -2,6 +2,35 @@
 title: "Fu Ouyang"
 pagetitle: "Fu Ouyang"
 description: "Senior Lecturer in Economics, University of Queensland. Econometrics and data science."
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Fu Ouyang",
+      "jobTitle": "Senior Lecturer in Economics",
+      "url": "https://owlmetrics.github.io/",
+      "image": "https://owlmetrics.github.io/assets/og-card.png",
+      "email": "mailto:f.ouyang@uq.edu.au",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "The University of Queensland",
+        "department": {"@type": "Organization", "name": "School of Economics"},
+        "url": "https://www.uq.edu.au/"
+      },
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Duke University", "url": "https://duke.edu/"},
+      "knowsAbout": ["Econometrics", "Discrete choice models", "Panel data", "Causal inference", "High-dimensional methods", "Machine learning"],
+      "sameAs": [
+        "https://orcid.org/0000-0001-5372-5206",
+        "https://scholar.google.com/citations?user=NMFTElIAAAAJ",
+        "https://about.uq.edu.au/experts/21150",
+        "http://www.linkedin.com/in/fu-ouyang-8569a420b",
+        "https://github.com/OwlMetrics",
+        "https://ideas.repec.org/e/pou68.html"
+      ]
+    }
+    </script>
 ---
 
 <div class="quick-links">
@@ -14,7 +43,7 @@ description: "Senior Lecturer in Economics, University of Queensland. Econometri
 
 I am a senior lecturer in Economics at the [University of Queensland](https://www.uq.edu.au/) (UQ) in Brisbane, Australia. I obtained a PhD in Economics from [Duke University](https://duke.edu/) in 2017 and joined UQ in 2018.
 
-### Research and Teaching Interests
+<h2 class="sec">Research and Teaching Interests</h2>
 
 ::: {.tags}
 [Discrete choice]{.tag} [Panel data]{.tag} [Causal inference]{.tag} [High-dimensional methods]{.tag} [Machine learning]{.tag}
@@ -22,7 +51,7 @@ I am a senior lecturer in Economics at the [University of Queensland](https://ww
 
 My main research and teaching interests lie in econometrics and data science, focusing on robust identification and estimation of multi-index and panel data models, causal inference methods, and dimension reduction techniques for managing high-dimensional data. I am actively developing methods for high-dimensional inference and exploring the intersection of econometrics and machine learning. In addition to my theoretical work, I apply these methods to real-world issues in areas such as health and financial economics.
 
-### Contact Information
+<h2 class="sec">Contact Information</h2>
 
 ::: {.contact}
 **Email:** [f.ouyang@uq.edu.au](mailto:f.ouyang@uq.edu.au) or [fu.ouyang.ac@gmail.com](mailto:fu.ouyang.ac@gmail.com)

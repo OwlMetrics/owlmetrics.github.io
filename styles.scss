@@ -43,9 +43,11 @@ main.content, #quarto-content main { max-width: 860px; margin-left: auto; margin
 #title-block-header { margin-bottom: 1.6rem; }
 #title-block-header .title { margin-bottom: 0 !important; }
 #title-block-header .quarto-title { border: 0; }
-// Centered, underlined section headings (Research page)
-h2.sec { text-align: center; font-size: 1.45rem; text-decoration: underline;
-  text-underline-offset: .3em; text-decoration-thickness: 1px; margin: 2.8rem 0 1.4rem; border: 0; }
+// Section headings: one style site-wide
+h2.sec { font-family: "PT Serif", Georgia, serif; font-weight: 700; font-size: 1.3rem; color: $navy;
+  text-align: left; text-decoration: none; margin: 2.4rem 0 .4rem; padding-bottom: .4rem;
+  border-bottom: 1px solid #cfcfcf; }
+main > h2.sec:first-of-type, .quick-links + p + h2.sec { margin-top: 1.8rem; }
 h3 { font-size: 1.25rem; font-weight: 700; margin-top: 2rem; }
 
 a { text-underline-offset: .15em; }
@@ -148,3 +150,7 @@ footer.footer { font-size: .85rem; border-top: 1px solid #ddd; }
 .tags { margin: -.2rem 0 .8rem; line-height: 2; }
 .tag { display: inline-block; font-size: .78rem; color: $navy; background: rgba($navy, .08);
   border-radius: 4px; padding: .05rem .55rem; margin: 0 .25rem .3rem 0; line-height: 1.6; white-space: nowrap; }
+
+// ---- Resources ----
+.resource { padding: .7rem 0; }
+.res-kind { margin: 0 0 0 .4rem; vertical-align: .1em; font-family: "Lato", sans-serif; font-weight: 400; }

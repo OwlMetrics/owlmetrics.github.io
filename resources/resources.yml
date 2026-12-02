@@ -1,0 +1,33 @@
+# Resources, grouped by "group". Fields: group, title, url, kind (short label), note (optional)
+- group: "Causal Inference (General Introduction)"
+  title: "Everyday causal inference"
+  url: https://www.everydaycausal.com/
+  kind: "Website"
+
+- group: "Difference-in-Differences"
+  title: "Sant'Anna's DiD Resources"
+  url: https://psantanna.com/did-resources/
+  kind: "Website"
+
+- group: "Difference-in-Differences"
+  title: "de Chaisemartin's ChatDID"
+  url: https://chatgpt.com/g/g-6a20206ca0508191bcbb14e28b35a5b6-chatdid
+  kind: "AI assistant"
+
+- group: "Difference-in-Differences"
+  title: "Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions"
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4487202
+  kind: "Book"
+  note: "by de Chaisemartin and d'Haultfoeuille"
+
+- group: "Toolkits and Web Apps"
+  title: "Deep Review"
+  url: https://research.google/deepreview/
+  kind: "Web app"
+  note: "Audit complex technical documents (e.g., research papers) for math errors, logical gaps, and unsupported claims"
+
+- group: "Toolkits and Web Apps"
+  title: "TeXcount"
+  url: https://app.uio.no/ifi/texcount/online.php
+  kind: "Web app"
+  note: "Count words in LaTeX manuscripts"

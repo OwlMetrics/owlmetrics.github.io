@@ -1,0 +1,8 @@
+<% let last = null; for (const item of items) { if (item.group !== last) { if (last !== null) { %></div><% } last = item.group; %>
+<h2 class="sec"><%= item.group %></h2>
+<div class="paper-list"><% } %>
+<article class="paper resource" <%= metadataAttrs(item) %>>
+<div class="paper-title"><a href="<%= item.url %>"><%= item.title %></a><% if (item.kind) { %> <span class="paper-status res-kind"><%= item.kind %></span><% } %></div>
+<% if (item.note) { %><div class="paper-authors"><%= item.note %></div><% } %>
+</article>
+<% } if (last !== null) { %></div><% } %>

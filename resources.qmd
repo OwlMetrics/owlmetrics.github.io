@@ -2,37 +2,16 @@
 title: "Resources"
 pagetitle: "Resources | Fu Ouyang"
 description: "Online learning and research resources collected by Fu Ouyang."
+listing:
+  - id: resource-list
+    contents: resources/resources.yml
+    template: resources/resource.ejs
+    sort: false
 ---
 
+<!-- Resources live in resources/resources.yml; entries with the same "group" are listed together. -->
 
 Here I collect some valuable online learning and research resources:
 
-<details class="collapse-item heading">
-<summary>Causal Inference (General Introduction)</summary>
-<div class="collapse-body">
-
-- [Everyday causal inference](https://www.everydaycausal.com/)
-
-</div>
-</details>
-
-<details class="collapse-item heading">
-<summary>Difference-in-Differences</summary>
-<div class="collapse-body">
-
-- [Sant'Anna's DiD Resources](https://psantanna.com/did-resources/)
-- [de Chaisemartin's ChatDID](https://chatgpt.com/g/g-6a20206ca0508191bcbb14e28b35a5b6-chatdid)
-- Book: [Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4487202), by de Chaisemartin and d'Haultfoeuille
-
-</div>
-</details>
-
-<details class="collapse-item heading">
-<summary>Toolkits and Web Apps</summary>
-<div class="collapse-body">
-
-- [Deep Review](https://research.google/deepreview/) : Audit complex technical documents (e.g., research papers) for math errors, logical gaps, and unsupported claims
-- [TeXcount](https://app.uio.no/ifi/texcount/online.php): Count words in LaTeX manuscripts
-
-</div>
-</details>
+::: {#resource-list}
+:::

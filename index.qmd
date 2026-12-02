@@ -17,7 +17,7 @@ I am a senior lecturer in Economics at the [University of Queensland](https://ww
 ### Research and Teaching Interests
 
 ::: {.tags}
-[Econometrics]{.tag} [Data science]{.tag} [Multi-index models]{.tag} [Panel data]{.tag} [Causal inference]{.tag} [High-dimensional methods]{.tag} [Econometrics & machine learning]{.tag} [Health economics]{.tag} [Financial economics]{.tag}
+[Discrete choice]{.tag} [Panel data]{.tag} [Causal inference]{.tag} [High-dimensional methods]{.tag} [Machine learning]{.tag}
 :::
 
 My main research and teaching interests lie in econometrics and data science, focusing on robust identification and estimation of multi-index and panel data models, causal inference methods, and dimension reduction techniques for managing high-dimensional data. I am actively developing methods for high-dimensional inference and exploring the intersection of econometrics and machine learning. In addition to my theoretical work, I apply these methods to real-world issues in areas such as health and financial economics.

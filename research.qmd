@@ -2,94 +2,48 @@
 title: "Research"
 pagetitle: "Research | Fu Ouyang"
 description: "Publications, working papers, and work in progress by Fu Ouyang."
+listing:
+  - id: publications
+    contents: papers/publications.yml
+    template: papers/paper.ejs
+    sort: false
+  - id: working-papers
+    contents: papers/working-papers.yml
+    template: papers/paper.ejs
+    sort: false
 ---
 
+<!-- Papers live in papers/publications.yml and papers/working-papers.yml. -->
 
 <h2 class="sec">Publications</h2>
 
-<details class="collapse-item">
-<summary><span class="pub-num">1.</span>"<a href="https://doi.org/10.1016/j.jeconom.2025.106069">High Dimensional Binary Choice Model with Unknown Heteroskedasticity or Instrumental Variables</a>," 2025, <strong><em>Journal of Econometrics</em></strong>, with Thomas T. Yang.</summary>
-<div class="collapse-body">
-
-**Working paper version:** [[arXiv](http://arxiv.org/abs/2311.07067)]
-
-**Abstract:** This paper proposes a new method for estimating high-dimensional binary choice models. We consider a semiparametric model that places no distributional assumptions on the error term, allows for heteroskedastic errors, and permits endogenous regressors. Our approaches extend the special regressor estimator originally proposed by Lewbel (2000). This estimator becomes impractical in high-dimensional settings due to the curse of dimensionality in conditional density estimation. To overcome this challenge, we introduce an innovative data-driven dimension reduction method for nonparametric kernel estimators, which constitutes the main contribution of this work. The method combines distance-covariance-based screening with cross-validation (CV), enabling special regressor estimation in high dimensions. Using this new feasible conditional density estimator, we address variable and moment (instrumental variable) selection problems for these models. We apply penalized least squares (LS) and generalized method of moments (GMM) estimators with an L~1~ Lasso penalty. A comprehensive analysis of the oracle and asymptotic properties of these estimators is provided. Finally, through Monte Carlo simulations and an empirical study of rural Chinese residents' migration intentions, we demonstrate the effectiveness of our proposed methods in finite samples.
-
-**Podcast:** Click [[here](https://drive.google.com/file/d/1jYJR_ohbNDNWHPI1SyvNUBa7Ovpk2pUo/view)] to listen to a 5-minute briefing on this paper (created using NotebookLM).
-
-</div>
-</details>
-
-<details class="collapse-item">
-<summary><span class="pub-num">2.</span>"<a href="https://doi.org/10.1080/07350015.2024.2412006">Revisiting Panel Data Discrete Choice Models with Lagged Dependent Variables</a>," 2025, <strong><em>Journal of Business &amp; Economic Statistics</em></strong>, with Christopher Dobronyi and Thomas T. Yang.</summary>
-<div class="collapse-body">
-
-**Working paper version:** [[arXiv](https://arxiv.org/abs/2301.09379)]
-
-**Abstract:** This paper revisits the identification and estimation of a class of semiparametric (distribution-free) panel data binary choice models with lagged dependent variables, exogenous covariates, and entity-fixed effects. We provide a novel identification strategy based on an "identification at infinity" argument. In contrast with the celebrated Honoré and Kyriazidou (2000), our method permits time trends of any form and does not suffer from the "curse of dimensionality". We propose an easily implementable conditional maximum score estimator. The asymptotic properties of the proposed estimator are fully characterized. A small-scale Monte Carlo study demonstrates that our approach performs satisfactorily in finite samples. We illustrate the usefulness of our method by presenting an empirical application to enrollment in private hospital insurance using the Household, Income and Labor Dynamics in Australia (HILDA) Survey data.
-
-</div>
-</details>
-
-<details class="collapse-item">
-<summary><span class="pub-num">3.</span>"<a href="https://doi.org/10.1017/S0266466624000057">Semiparametric Estimation of Dynamic Binary Choice Panel Data Models</a>," 2025, <strong><em>Econometric Theory</em></strong>, with Thomas T. Yang.</summary>
-<div class="collapse-body">
-
-**Working paper version:** [[arXiv](https://arxiv.org/abs/2202.12062)]
-
-**Abstract:** We propose a new approach to the semiparametric analysis of panel data binary choice models with fixed effects and dynamics (lagged dependent variables). The model under consideration has the same random utility framework as in Honoré and Kyriazidou (2000). We demonstrate that, with additional serial dependence conditions on the process of deterministic utility and tail restrictions on the error distribution, the (point) identification of the model can proceed in two steps, and requires matching only the value of an index function of explanatory variables over time, rather than the value of each explanatory variable. Our identification method motivates an easily implementable, two-step maximum score (2SMS) procedure, producing estimators whose rates of convergence, unlike those of Honoré and Kyriazidou (2000), are independent of the model dimension. We then analyze the asymptotic properties of the 2SMS procedure and propose bootstrap-based distributional approximations for inference. Monte Carlo simulations indicate that our procedure performs satisfactorily in finite samples.
-
-</div>
-</details>
-
-<details class="collapse-item">
-<summary><span class="pub-num">4.</span>"<a href="https://doi.org/10.3982/QE1315">Inference on Semiparametric Multinomial Response Models</a>," 2021, <strong><em>Quantitative Economics</em></strong>, with Shakeeb Khan and Elie Tamer.</summary>
-<div class="collapse-body">
-
-**Online appendix:** [[online appendix](https://drive.google.com/open?id=1Jd224-x40EYQBNhDzs-g3Jwnt4i9KSHR)]
-
-**Abstract:** We explore inference on regression coefficients in semiparametric multinomial response models. We consider cross-sectional, static, and dynamic panel settings, focusing throughout on inference under sufficient conditions for point identification. The approach to identification uses a matching insight throughout all three models, coupled with variation in regressors: with cross-section data, we match across individuals, while with panel data, we match within individuals over time. Across models, we relax the Independence of Irrelevant Alternatives assumption and allow arbitrary correlation among the unobservables that determine the utilities of the various alternatives. For the cross-sectional model, estimation is based on a localized rank objective function, analogous to that used in Abrevaya, Hausman, and Khan (2010), and presents a generalization of existing approaches. In panel data settings, rates of convergence are shown to exhibit a curse of dimensionality with respect to the number of alternatives. The results for the dynamic panel data model generalize the work of Honoré and Kyriazidou (2000) to cover the semiparametric multinomial case. A simulation study establishes the adequate finite-sample properties of our new procedures. We apply our estimators to a scanner panel data set.
-
-</div>
-</details>
-
-<details class="collapse-item">
-<summary><span class="pub-num">5.</span>"<a href="https://doi.org/10.1016/j.econlet.2020.109321">Semiparametric Identification and Estimation of Discrete Choice Models for Bundles</a>," 2020, <strong><em>Economics Letters</em></strong>, with Thomas T. Yang and Hanghui Zhang.</summary>
-<div class="collapse-body">
-
-**Online appendix:** [[online appendix](https://drive.google.com/open?id=1Os8yf0Wac-hL-xaA-es4ZW0Ibf2OgI3G)]
-
-**Abstract:** We study (point) identification of preference coefficients in semiparametric discrete choice models for bundles. The approach to identification uses an "identification at infinity" (Chamberlain, 1986) insight, combined with median independence restrictions on unobservables. We propose two-stage maximum-score (MS) estimators and establish their consistency. Monte Carlo evidence demonstrates that our approach performs satisfactorily in finite samples.
-
-</div>
-</details>
+::: {#publications}
+:::
 
 <h2 class="sec">Working Papers</h2>
 
-::: {.pubs-wrap}
-1. "Semiparametric Discrete Choice Models for Bundles," with Thomas T. Yang [[arXiv](https://arxiv.org/abs/2306.04135)], ***R&R at Econometric Reviews***.
-
-2. "Dimension Reduction for Conditional Density Estimation with Applications to High-Dimensional Causal Inference," with Jianhua Mei and Thomas T. Yang [[arXiv](http://arxiv.org/abs/2507.22312), [slides](https://drive.google.com/file/d/1Lie0z6WDbUzLepKc1Dm0zW6hVt4tQPNd/view)], ***under review***.
-
-3. "Are Different Risky Behaviors Complements or Substitutes? Evidence from Smoking and Drinking," with Tianyi Li and KK Tang [[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5634459)], ***under review***.
-
-4. "Uncovering Sparse Financial Networks with Information Criteria," with Thomas T. Yang and Wenying Yao [[arXiv](https://arxiv.org/abs/2601.03598), [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6154647), [Podcast](https://drive.google.com/file/d/1RzI4B-WycM2qOmlWCnzwW5tfbVkLACAh/view)], ***R&R at Journal of Econometrics***.
-
-5. "Discovering Sparsity Structure in Nonparametric Regression: An Adaptive Overlapping Group Lasso Approach with Application to Doubly Robust Difference-in-Differences," with Jianhua Mei and Thomas T. Yang [arXiv, [slides](https://drive.google.com/file/d/1iM05sByso-IVzwGUK634bzBvrgHFYcTX/view)].
-
-6. "Least Absolute Deviation Estimation of Distribution-Free Bundle Choice Models," with Thomas T. Yang [[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6237984), [online appendix](https://drive.google.com/open?id=1Y7edU4UQ8OFnNITfBgZfzQcm-d-xJBwq)], ***under review***.
-
-7. "Does Social Capital Attenuate Negative Mental Health Shocks? Evidence From a Natural Experiment," with Jonas Fooken, Xinyang Li, and KK Tang [coming soon].
+::: {#working-papers}
 :::
 
 <h2 class="sec">Work in Progress</h2>
 
-1. "Deep Neural Network Estimation of Semiparametric Multi-Index-Single-Crossing Models," with Yiran Xie, Thomas T. Yang, Nan Ye.
+::: {.wip}
+- "Deep Neural Network Estimation of Semiparametric Multi-Index-Single-Crossing Models," with Yiran Xie, Thomas T. Yang, Nan Ye.
+- "Dimension-Reduced Doubly Robust DiD Estimation in High-Dimensional Settings," with Xinyang Li and KK Tang.
+- "Dependence-Based Dimension Reduction for Large Sample Sizes," with Jianhua Mei and Thomas T. Yang.
+- "A General Testing Framework for Valuation Distributions in First-Price Auctions," with Tong Li and Thomas T. Yang.
+- "Copula-based Demand Estimation of Potentially Complementary Products," with Shuo Jiang, Thomas T. Yang, Ruijin Zhang, and Jialiang Zhu.
+:::
 
-2. "Dimension-Reduced Doubly Robust DiD Estimation in High-Dimensional Settings," with Xinyang Li and KK Tang.
-
-3. "Dependence-Based Dimension Reduction for Large Sample Sizes," with Jianhua Mei and Thomas T. Yang.
-
-4. "A General Testing Framework for Valuation Distributions in First-Price Auctions," with Tong Li and Thomas T. Yang.
-
-5. "Copula-based Demand Estimation of Potentially Complementary Products," with Shuo Jiang, Thomas T. Yang, Ruijin Zhang, and Jialiang Zhu.
+```{=html}
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('.pill-toggle');
+  if (!b) return;
+  var t = document.getElementById(b.getAttribute('aria-controls'));
+  var open = b.getAttribute('aria-expanded') === 'true';
+  b.setAttribute('aria-expanded', String(!open));
+  t.hidden = open;
+});
+</script>
+```

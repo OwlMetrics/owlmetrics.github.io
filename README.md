@@ -7,7 +7,10 @@ Source for Fu Ouyang's academic website, built with [Quarto](https://quarto.org)
 | Page | File |
 |---|---|
 | Home | `index.qmd` |
-| Research | `research.qmd` |
+| Research page layout | `research.qmd` |
+| Publications | `papers/publications.yml` |
+| Working papers | `papers/working-papers.yml` |
+| Paper entry template | `papers/paper.ejs` |
 | Teaching | `teaching.qmd` |
 | Resources | `resources.qmd` |
 | Colors, fonts, layout | `styles.scss` |
@@ -15,7 +18,9 @@ Source for Fu Ouyang's academic website, built with [Quarto](https://quarto.org)
 
 Edit a file on GitHub (pencil icon) or locally, commit to `main`, and the site rebuilds in about a minute.
 
-Collapsible entries (publication abstracts, course details) are `<details class="collapse-item">` blocks; copy an existing one to add a new entry. Leave a blank line after `<div class="collapse-body">` and before `</div>` so the Markdown inside is rendered.
+To add a paper, copy an entry in `papers/publications.yml` or `papers/working-papers.yml` and edit the fields (`title`, `url`, `coauthors`, `journal` + `cite` or `status` + `status_journal`, `links`, `abstract`). Entries appear in the order listed. Use plain text and Unicode (e.g. “ ” – L₁); HTML tags are not rendered in these fields.
+
+Collapsible entries on the Teaching and Resources pages are `<details class="collapse-item">` blocks; copy an existing one to add a new entry. Leave a blank line after `<div class="collapse-body">` and before `</div>` so the Markdown inside is rendered.
 
 ## Local preview
 

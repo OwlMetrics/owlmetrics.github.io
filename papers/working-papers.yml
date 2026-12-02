@@ -1,0 +1,66 @@
+# Working papers. Same fields as publications.yml; "status" (+ optional "status_journal") replaces journal/cite.
+- title: "Semiparametric Discrete Choice Models for Bundles"
+  url: https://arxiv.org/abs/2306.04135
+  coauthors: "with Thomas T. Yang"
+  status: "R&R"
+  status_journal: "Econometric Reviews"
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2306.04135
+  abstract: "We propose two approaches to estimate semiparametric discrete choice models for bundles. Our first approach is a kernel-weighted rank estimator based on a matching-based identification strategy. We establish its complete asymptotic properties and prove the validity of the nonparametric bootstrap for inference. We then introduce a new multi-index least absolute deviations (LAD) estimator as an alternative, of which the main advantage is its capacity to estimate preference parameters on both alternative- and agent-specific regressors. Both methods can account for arbitrary correlation in disturbances across choices, with the former also allowing for interpersonal heteroskedasticity. We also demonstrate that the identification strategy underlying these procedures can be extended naturally to panel data settings, producing an analogous localized maximum score estimator and a LAD estimator for estimating bundle choice models with fixed effects. We derive the limiting distribution of the former and verify the validity of the numerical bootstrap as an inference tool. All our proposed methods can be applied to general multi-index models. Monte Carlo experiments show that they perform well in finite samples."
+
+- title: "Dimension Reduction for Conditional Density Estimation with Applications to High-Dimensional Causal Inference"
+  url: http://arxiv.org/abs/2507.22312
+  coauthors: "with Jianhua Mei and Thomas T. Yang"
+  status: "Under review"
+  links:
+    - label: arXiv
+      url: http://arxiv.org/abs/2507.22312
+    - label: Slides
+      url: https://drive.google.com/file/d/1Lie0z6WDbUzLepKc1Dm0zW6hVt4tQPNd/view
+  abstract: "We propose a novel and computationally efficient approach for nonparametric conditional density estimation in high-dimensional settings that achieves dimension reduction without imposing restrictive distributional or functional form assumptions. To uncover the underlying sparsity structure of the data, we develop an innovative conditional dependence measure and a modified cross-validation procedure that enables data-driven variable selection, thereby circumventing the need for subjective threshold selection. We demonstrate the practical utility of our dimension-reduced conditional density estimation by applying it to doubly robust estimators for average treatment effects. Notably, our proposed procedure is able to select relevant variables for nonparametric propensity score estimation and also inherently reduce the dimensionality of outcome regressions through a refined ignorability condition. We evaluate the finite-sample properties of our approach through comprehensive simulation studies and an empirical study on the effects of 401(k) eligibility on savings using SIPP data."
+
+- title: "Are Different Risky Behaviors Complements or Substitutes? Evidence from Smoking and Drinking"
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5634459
+  coauthors: "with Tianyi Li and KK Tang"
+  status: "Under review"
+  links:
+    - label: SSRN
+      url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5634459
+  abstract: "This paper investigates the bidirectional causal relationship between smoking and drinking, focusing on whether they act as complements or substitutes. Using 21 waves of nationally representative longitudinal data from the Household, Income and Labour Dynamics in Australia survey (2002–2022), we apply a fixed-effects instrumental variable approach to address endogeneity, exploiting state-level smoking and drinking ban policies as instruments. Our results show that smoking significantly increases alcohol consumption, and alcohol consumption significantly increases smoking, indicating that the two behaviours are complements with a robust bidirectional causal link. This suggests that interventions targeting one behaviour may generate spillover effects on the other, underscoring the need for integrated public health strategies that account for the co-occurrence and interaction of multiple risky behaviours."
+
+- title: "Uncovering Sparse Financial Networks with Information Criteria"
+  url: https://arxiv.org/abs/2601.03598
+  coauthors: "with Thomas T. Yang and Wenying Yao"
+  status: "R&R"
+  status_journal: "Journal of Econometrics"
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2601.03598
+    - label: SSRN
+      url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6154647
+    - label: Audio summary
+      url: https://drive.google.com/file/d/1RzI4B-WycM2qOmlWCnzwW5tfbVkLACAh/view
+  abstract: "Empirical measures of financial connectedness based on Forecast Error Variance Decompositions (FEVDs) often yield dense network structures that obscure true transmission channels and complicate the identification of systemic risk. This paper proposes a novel information-criterion-based approach to uncover sparse, economically meaningful financial networks. By reformulating FEVD-based connectedness as a regression problem, we develop a model selection framework that consistently recovers the active set of spillover channels. We extend this method to generalized FEVDs to accommodate correlated shocks and introduce a data-driven procedure for tuning the penalty parameter using pseudo-out-of-sample forecast performance. Monte Carlo simulations demonstrate the approach's effectiveness with finite samples and its robustness to approximately sparse networks and heavy-tailed errors. Applications to global stock markets, S&P 500 sectoral indices, and commodity futures highlight the prevalence of sparse networks in empirical settings."
+
+- title: "Discovering Sparsity Structure in Nonparametric Regression: An Adaptive Overlapping Group Lasso Approach with Application to Doubly Robust Difference-in-Differences"
+  coauthors: "with Jianhua Mei and Thomas T. Yang"
+  status: "arXiv version coming soon"
+  links:
+    - label: Slides
+      url: https://drive.google.com/file/d/1iM05sByso-IVzwGUK634bzBvrgHFYcTX/view
+
+- title: "Least Absolute Deviation Estimation of Distribution-Free Bundle Choice Models"
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6237984
+  coauthors: "with Thomas T. Yang"
+  status: "Under review"
+  links:
+    - label: SSRN
+      url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6237984
+    - label: Online appendix
+      url: https://drive.google.com/open?id=1Y7edU4UQ8OFnNITfBgZfzQcm-d-xJBwq
+  abstract: "This paper introduces a distribution-free least absolute deviation (LAD) estimator for semiparametric bundle choice models. Our identification strategy relates differences in covariate indices to differences in conditional choice probabilities and requires no parametric assumptions on the distribution of unobservables. We extend this framework from cross-sectional models to panel data models with fixed effects and establish consistency in both contexts. Monte Carlo experiments show that the proposed estimators perform well in finite samples."
+
+- title: "Does Social Capital Attenuate Negative Mental Health Shocks? Evidence From a Natural Experiment"
+  coauthors: "with Jonas Fooken, Xinyang Li, and KK Tang"
+  status: "Draft coming soon"

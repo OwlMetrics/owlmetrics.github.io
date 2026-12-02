@@ -1,0 +1,63 @@
+# Published papers, newest first. Each entry:
+#   title, url (DOI), coauthors, journal, cite, links (label + url), abstract
+- title: "High Dimensional Binary Choice Model with Unknown Heteroskedasticity or Instrumental Variables"
+  url: https://doi.org/10.1016/j.jeconom.2025.106069
+  coauthors: "with Thomas T. Yang"
+  journal: "Journal of Econometrics"
+  cite: "251, 106069, 2025"
+  links:
+    - label: Journal
+      url: https://doi.org/10.1016/j.jeconom.2025.106069
+    - label: arXiv
+      url: http://arxiv.org/abs/2311.07067
+    - label: Audio summary
+      url: https://drive.google.com/file/d/1jYJR_ohbNDNWHPI1SyvNUBa7Ovpk2pUo/view
+  abstract: "This paper proposes a new method for estimating high-dimensional binary choice models. We consider a semiparametric model that places no distributional assumptions on the error term, allows for heteroskedastic errors, and permits endogenous regressors. Our approaches extend the special regressor estimator originally proposed by Lewbel (2000). This estimator becomes impractical in high-dimensional settings due to the curse of dimensionality in conditional density estimation. To overcome this challenge, we introduce an innovative data-driven dimension reduction method for nonparametric kernel estimators, which constitutes the main contribution of this work. The method combines distance-covariance-based screening with cross-validation (CV), enabling special regressor estimation in high dimensions. Using this new feasible conditional density estimator, we address variable and moment (instrumental variable) selection problems for these models. We apply penalized least squares (LS) and generalized method of moments (GMM) estimators with an L₁ Lasso penalty. A comprehensive analysis of the oracle and asymptotic properties of these estimators is provided. Finally, through Monte Carlo simulations and an empirical study of rural Chinese residents' migration intentions, we demonstrate the effectiveness of our proposed methods in finite samples."
+
+- title: "Revisiting Panel Data Discrete Choice Models with Lagged Dependent Variables"
+  url: https://doi.org/10.1080/07350015.2024.2412006
+  coauthors: "with Christopher Dobronyi and Thomas T. Yang"
+  journal: "Journal of Business & Economic Statistics"
+  cite: "43(3), 568–578, 2025"
+  links:
+    - label: Journal
+      url: https://doi.org/10.1080/07350015.2024.2412006
+    - label: arXiv
+      url: https://arxiv.org/abs/2301.09379
+  abstract: "This paper revisits the identification and estimation of a class of semiparametric (distribution-free) panel data binary choice models with lagged dependent variables, exogenous covariates, and entity-fixed effects. We provide a novel identification strategy based on an “identification at infinity” argument. In contrast with the celebrated Honoré and Kyriazidou (2000), our method permits time trends of any form and does not suffer from the “curse of dimensionality”. We propose an easily implementable conditional maximum score estimator. The asymptotic properties of the proposed estimator are fully characterized. A small-scale Monte Carlo study demonstrates that our approach performs satisfactorily in finite samples. We illustrate the usefulness of our method by presenting an empirical application to enrollment in private hospital insurance using the Household, Income and Labor Dynamics in Australia (HILDA) Survey data."
+
+- title: "Semiparametric Estimation of Dynamic Binary Choice Panel Data Models"
+  url: https://doi.org/10.1017/S0266466624000057
+  coauthors: "with Thomas T. Yang"
+  journal: "Econometric Theory"
+  cite: "41(4), 907–946, 2025"
+  links:
+    - label: Journal
+      url: https://doi.org/10.1017/S0266466624000057
+    - label: arXiv
+      url: https://arxiv.org/abs/2202.12062
+  abstract: "We propose a new approach to the semiparametric analysis of panel data binary choice models with fixed effects and dynamics (lagged dependent variables). The model under consideration has the same random utility framework as in Honoré and Kyriazidou (2000). We demonstrate that, with additional serial dependence conditions on the process of deterministic utility and tail restrictions on the error distribution, the (point) identification of the model can proceed in two steps, and requires matching only the value of an index function of explanatory variables over time, rather than the value of each explanatory variable. Our identification method motivates an easily implementable, two-step maximum score (2SMS) procedure, producing estimators whose rates of convergence, unlike those of Honoré and Kyriazidou (2000), are independent of the model dimension. We then analyze the asymptotic properties of the 2SMS procedure and propose bootstrap-based distributional approximations for inference. Monte Carlo simulations indicate that our procedure performs satisfactorily in finite samples."
+
+- title: "Inference on Semiparametric Multinomial Response Models"
+  url: https://doi.org/10.3982/QE1315
+  coauthors: "with Shakeeb Khan and Elie Tamer"
+  journal: "Quantitative Economics"
+  cite: "12(3), 743–777, 2021"
+  links:
+    - label: Journal
+      url: https://doi.org/10.3982/QE1315
+    - label: Online appendix
+      url: https://drive.google.com/open?id=1Jd224-x40EYQBNhDzs-g3Jwnt4i9KSHR
+  abstract: "We explore inference on regression coefficients in semiparametric multinomial response models. We consider cross-sectional, static, and dynamic panel settings, focusing throughout on inference under sufficient conditions for point identification. The approach to identification uses a matching insight throughout all three models, coupled with variation in regressors: with cross-section data, we match across individuals, while with panel data, we match within individuals over time. Across models, we relax the Independence of Irrelevant Alternatives assumption and allow arbitrary correlation among the unobservables that determine the utilities of the various alternatives. For the cross-sectional model, estimation is based on a localized rank objective function, analogous to that used in Abrevaya, Hausman, and Khan (2010), and presents a generalization of existing approaches. In panel data settings, rates of convergence are shown to exhibit a curse of dimensionality with respect to the number of alternatives. The results for the dynamic panel data model generalize the work of Honoré and Kyriazidou (2000) to cover the semiparametric multinomial case. A simulation study establishes the adequate finite-sample properties of our new procedures. We apply our estimators to a scanner panel data set."
+
+- title: "Semiparametric Identification and Estimation of Discrete Choice Models for Bundles"
+  url: https://doi.org/10.1016/j.econlet.2020.109321
+  coauthors: "with Thomas T. Yang and Hanghui Zhang"
+  journal: "Economics Letters"
+  cite: "193, 109321, 2020"
+  links:
+    - label: Journal
+      url: https://doi.org/10.1016/j.econlet.2020.109321
+    - label: Online appendix
+      url: https://drive.google.com/open?id=1Os8yf0Wac-hL-xaA-es4ZW0Ibf2OgI3G
+  abstract: "We study (point) identification of preference coefficients in semiparametric discrete choice models for bundles. The approach to identification uses an “identification at infinity” (Chamberlain, 1986) insight, combined with median independence restrictions on unobservables. We propose two-stage maximum-score (MS) estimators and establish their consistency. Monte Carlo evidence demonstrates that our approach performs satisfactorily in finite samples."

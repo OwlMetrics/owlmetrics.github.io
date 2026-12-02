@@ -22,16 +22,7 @@ website:
       - text: Resources
         href: resources.qmd
   page-footer:
-    left: "© 2026 Fu Ouyang"
-    right:
-      - icon: envelope
-        href: mailto:f.ouyang@uq.edu.au
-        aria-label: Email
-      - icon: linkedin
-        href: http://www.linkedin.com/in/fu-ouyang-8569a420b
-        aria-label: LinkedIn
-      - text: ORCID
-        href: https://orcid.org/0000-0001-5372-5206
+    center: "© 2026 Fu Ouyang"
 
 format:
   html:

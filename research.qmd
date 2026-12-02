@@ -13,26 +13,31 @@ listing:
     sort: false
 ---
 
-<!-- Papers live in papers/publications.yml and papers/working-papers.yml. -->
+<!-- Papers live in papers/publications.yml and papers/working-papers.yml.
+     Work in progress is the plain list below. Tab counts are filled in automatically. -->
 
-<h2 class="sec">Publications</h2>
+::: {.panel-tabset .research-tabs}
+
+## Publications
 
 ::: {#publications}
 :::
 
-<h2 class="sec">Working Papers</h2>
+## Working Papers
 
 ::: {#working-papers}
 :::
 
-<h2 class="sec">Work in Progress</h2>
+## In Progress
 
 ::: {.wip}
-- "Deep Neural Network Estimation of Semiparametric Multi-Index-Single-Crossing Models," with Yiran Xie, Thomas T. Yang, Nan Ye.
-- "Dimension-Reduced Doubly Robust DiD Estimation in High-Dimensional Settings," with Xinyang Li and KK Tang.
-- "Dependence-Based Dimension Reduction for Large Sample Sizes," with Jianhua Mei and Thomas T. Yang.
-- "A General Testing Framework for Valuation Distributions in First-Price Auctions," with Tong Li and Thomas T. Yang.
-- "Copula-based Demand Estimation of Potentially Complementary Products," with Shuo Jiang, Thomas T. Yang, Ruijin Zhang, and Jialiang Zhu.
+- **Deep Neural Network Estimation of Semiparametric Multi-Index-Single-Crossing Models** <span class="paper-who">with Yiran Xie, Thomas T. Yang, Nan Ye</span>
+- **Dimension-Reduced Doubly Robust DiD Estimation in High-Dimensional Settings** <span class="paper-who">with Xinyang Li and KK Tang</span>
+- **Dependence-Based Dimension Reduction for Large Sample Sizes** <span class="paper-who">with Jianhua Mei and Thomas T. Yang</span>
+- **A General Testing Framework for Valuation Distributions in First-Price Auctions** <span class="paper-who">with Tong Li and Thomas T. Yang</span>
+- **Copula-based Demand Estimation of Potentially Complementary Products** <span class="paper-who">with Shuo Jiang, Thomas T. Yang, Ruijin Zhang, and Jialiang Zhu</span>
+:::
+
 :::
 
 ```{=html}
@@ -44,6 +49,14 @@ document.addEventListener('click', function (e) {
   var open = b.getAttribute('aria-expanded') === 'true';
   b.setAttribute('aria-expanded', String(!open));
   t.hidden = open;
+});
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.research-tabs .nav-link').forEach(function (tab) {
+    var pane = document.querySelector(tab.getAttribute('data-bs-target') || tab.getAttribute('href'));
+    if (!pane) return;
+    var n = pane.querySelectorAll('.paper, .wip li').length;
+    if (n) tab.insertAdjacentHTML('beforeend', ' <span class="tab-count">' + n + '</span>');
+  });
 });
 </script>
 ```

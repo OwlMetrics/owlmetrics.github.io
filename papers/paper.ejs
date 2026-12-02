@@ -1,12 +1,9 @@
 <div class="paper-list">
 <% for (const item of items) { const uid = 'abs-' + Math.random().toString(36).slice(2, 9); %>
 <article class="paper" <%= metadataAttrs(item) %>>
-<h3 class="paper-title"><% if (item.url) { %><a href="<%= item.url %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></h3>
-<% if (item.coauthors) { %><div class="paper-authors"><%= item.coauthors %></div><% } %>
-<% if (item.journal) { %><div class="paper-venue"><em><%= item.journal %></em><% if (item.cite) { %>, <%= item.cite %><% } %></div><% } %>
-<% if (item.status) { %><div class="paper-status"><%= item.status %><% if (item.status_journal) { %>, <em><%= item.status_journal %></em><% } %></div><% } %>
-<% if ((item.links && item.links.length) || item.abstract) { %><div class="paper-links"><% for (const l of (item.links || [])) { %><a class="pill" href="<%= l.url %>"><%= l.label %></a><% } %><% if (item.abstract) { %><button type="button" class="pill pill-toggle" aria-expanded="false" aria-controls="<%= uid %>">Abstract</button><% } %></div><% } %>
-<% if (item.abstract) { %><div class="paper-abstract" id="<%= uid %>" hidden><%= item.abstract %></div><% } %>
+<div class="paper-title"><% if (item.url) { %><a href="<%= item.url %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></div>
+<div class="paper-meta"><span class="paper-who"><%= item.coauthors %></span><% if (item.journal) { %><span class="dot">·</span><span class="paper-venue"><em><%= item.journal %></em><% if (item.year) { %>, <%= item.year %><% } %></span><% } %><% if (item.status) { %><span class="paper-status"><%= item.status %><% if (item.status_journal) { %>, <em><%= item.status_journal %></em><% } %></span><% } %><span class="paper-links"><% for (const l of (item.links || [])) { %><a class="pill" href="<%= l.url %>"><%= l.label %></a><% } %><% if (item.abstract) { %><button type="button" class="pill pill-toggle" aria-expanded="false" aria-controls="<%= uid %>">Abstract</button><% } %></span></div>
+<% if (item.abstract) { %><div class="paper-abstract" id="<%= uid %>" hidden><% if (item.journal) { %><div class="paper-ref"><em><%= item.journal %></em><% if (item.cite) { %>, <%= item.cite %><% } %><% if (item.year) { %>, <%= item.year %><% } %>.</div><% } %><%= item.abstract %></div><% } %>
 </article>
 <% } %>
 </div>

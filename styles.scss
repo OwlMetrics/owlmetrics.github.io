@@ -94,26 +94,40 @@ footer.footer { font-size: .85rem; border-top: 1px solid #ddd; }
 // Keep the page description for search engines/link previews, not on the page
 #title-block-header .description, #title-block-header .quarto-title-meta { display: none; }
 
-// ---- Research: paper entries ----
-.paper-list { margin: 0 0 1rem; }
-.paper { padding: 1.15rem 0 1.2rem; border-bottom: 1px solid #d6d6d6; }
+// ---- Research: tabs + compact paper entries ----
+.research-tabs { margin-top: .5rem; }
+.research-tabs .nav-tabs { border-bottom: 1px solid #cfcfcf; justify-content: center; gap: .25rem; }
+.research-tabs .nav-tabs .nav-link { font-family: "PT Serif", Georgia, serif; font-weight: 700; font-size: 1.02rem;
+  color: #555; border: 0; border-bottom: 3px solid transparent; background: transparent; padding: .55rem 1rem; }
+.research-tabs .nav-tabs .nav-link:hover { color: $navy; }
+.research-tabs .nav-tabs .nav-link.active { color: $navy; border-bottom-color: $navy; background: transparent; }
+.tab-count { font-family: "Lato", sans-serif; font-size: .72rem; font-weight: 700; color: $navy;
+  background: rgba($navy, .1); border-radius: 999px; padding: .05rem .45rem; margin-left: .2rem; vertical-align: .12em; }
+.research-tabs .tab-content { border: 0; padding: .4rem 0 0; }
+
+.paper { padding: .75rem 0 .8rem; border-bottom: 1px solid #dcdcdc; }
 .paper:last-child { border-bottom: 0; }
-.paper-title { font-family: "PT Serif", Georgia, serif; font-size: 1.08rem; font-weight: 700;
-  line-height: 1.4; margin: 0 0 .3rem; color: $ink; }
-.paper-title, .paper-title a { font-weight: 700 !important; }
+.paper-title, .paper-title a { font-family: "PT Serif", Georgia, serif; font-weight: 700; font-size: 1.02rem; line-height: 1.4; }
+.paper-title { color: $ink; }
 .paper-title a { color: $navy; text-decoration: none; }
 .paper-title a:hover { text-decoration: underline; }
-.paper-authors { font-size: .95rem; color: #444; line-height: 1.5; }
-.paper-venue { font-size: .95rem; color: #333; line-height: 1.5; }
-.paper-status { display: inline-block; margin-top: .3rem; font-size: .8rem; letter-spacing: .01em;
-  color: $navy; background: rgba($navy, .08); border-radius: 4px; padding: .1rem .5rem; line-height: 1.5; }
-.paper-links { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; }
-.pill { font: inherit; font-size: .8rem; line-height: 1.6; padding: .1rem .7rem; border-radius: 999px;
+.paper-meta { display: flex; flex-wrap: wrap; align-items: center; column-gap: .45rem; row-gap: .25rem;
+  margin-top: .2rem; font-size: .9rem; line-height: 1.5; color: #444; }
+.paper-meta .dot { color: #999; }
+.paper-status { font-size: .76rem; color: $navy; background: rgba($navy, .08); border-radius: 4px; padding: 0 .45rem; line-height: 1.6; }
+.paper-links { display: inline-flex; flex-wrap: wrap; gap: .3rem; margin-left: auto; }
+.pill { font: inherit; font-size: .74rem; line-height: 1.5; padding: 0 .6rem; border-radius: 999px;
   border: 1px solid rgba($navy, .35); color: $navy; background: transparent; text-decoration: none; cursor: pointer; }
 .pill:hover, .pill-toggle[aria-expanded="true"] { background: $navy; color: #fff; border-color: $navy; }
 .pill-toggle::after { content: " \25BE"; }
 .pill-toggle[aria-expanded="true"]::after { content: " \25B4"; }
-.paper-abstract { margin-top: .75rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid rgba($navy, .25);
-  font-size: .93rem; line-height: 1.7; text-align: justify; hyphens: auto; color: #333; }
-.wip ul { padding-left: 1.1rem; }
-.wip li { margin-bottom: .45rem; }
+.paper-abstract { margin-top: .6rem; padding: .1rem 0 .1rem .9rem; border-left: 3px solid rgba($navy, .25);
+  font-size: .9rem; line-height: 1.65; text-align: justify; hyphens: auto; color: #333; }
+.paper-ref { text-align: left; margin-bottom: .35rem; color: #222; }
+@media (max-width: 600px) { .paper-links { margin-left: 0; width: 100%; } }
+
+.wip ul { list-style: none; padding-left: 0; margin-top: .3rem; }
+.wip li { padding: .6rem 0; border-bottom: 1px solid #dcdcdc; line-height: 1.45; }
+.wip li:last-child { border-bottom: 0; }
+.wip li strong { font-family: "PT Serif", Georgia, serif; font-size: 1rem; }
+.wip .paper-who { display: block; font-size: .9rem; color: #444; }

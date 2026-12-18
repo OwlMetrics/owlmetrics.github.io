@@ -1,0 +1,12 @@
+<div class="paper-list">
+<% for (const item of items) { const uid = 'sum-' + Math.random().toString(36).slice(2, 9); %>
+<article class="paper grant" <%= metadataAttrs(item) %>>
+<div class="paper-title"><% if (item.url) { %><a href="<%= item.url %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></div>
+<% if (item.coauthors) { %><div class="paper-authors"><%= item.coauthors %></div><% } %>
+<% if (item.scheme) { %><div class="paper-venue"><em><%= item.scheme %></em><% if (item.funder) { %>, <%= item.funder %><% } %><% if (item.year) { %>, <%= item.year %><% } %></div><% } %>
+<% if (item.status) { %><div class="paper-status"><%= item.status %></div><% } %>
+<% if ((item.links && item.links.length) || item.summary) { %><div class="paper-links"><% for (const l of (item.links || [])) { %><a class="pill" href="<%= l.url %>"><%= l.label %></a><% } %><% if (item.summary) { %><button type="button" class="pill pill-toggle" aria-expanded="false" aria-controls="<%= uid %>">Summary</button><% } %></div><% } %>
+<% if (item.summary) { %><div class="paper-abstract" id="<%= uid %>" hidden><p><%= item.summary %></p><% if (item.scheme_full || item.duration) { %><p class="grant-meta"><% if (item.scheme_full) { %>Scheme: <%= item.scheme_full %><% } %><% if (item.scheme_full && item.duration) { %><br><% } %><% if (item.duration) { %>Duration: <%= item.duration %><% } %></p><% } %></div><% } %>
+</article>
+<% } %>
+</div>

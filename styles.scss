@@ -126,6 +126,9 @@ footer.footer { font-size: .85rem; border-top: 1px solid #ddd; }
 .paper-abstract { margin-top: .75rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid rgba($navy, .25);
   font-size: .93rem; line-height: 1.7; text-align: justify; hyphens: auto; color: #333; }
 
+.grant-meta { margin: .6rem 0 0; font-size: .88rem; color: #555; text-align: left; }
+.paper-abstract p:last-child { margin-bottom: 0; }
+
 .wip ul { list-style: none; padding-left: 0; margin-top: .3rem; }
 .wip li { padding: .6rem 0; border-bottom: 1px solid #dcdcdc; line-height: 1.45; }
 .wip li:last-child { border-bottom: 0; }

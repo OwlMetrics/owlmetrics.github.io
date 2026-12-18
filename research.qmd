@@ -1,11 +1,15 @@
 ---
 title: "Research"
 pagetitle: "Research | Fu Ouyang"
-description: "Publications, working papers, and work in progress by Fu Ouyang."
+description: "Publications, research grants, working papers, and work in progress by Fu Ouyang."
 listing:
   - id: publications
     contents: papers/publications.yml
     template: papers/paper.ejs
+    sort: false
+  - id: grants
+    contents: papers/grants.yml
+    template: papers/grant.ejs
     sort: false
   - id: working-papers
     contents: papers/working-papers.yml
@@ -13,7 +17,7 @@ listing:
     sort: false
 ---
 
-<!-- Papers live in papers/publications.yml and papers/working-papers.yml.
+<!-- Papers live in papers/publications.yml and papers/working-papers.yml; grants in papers/grants.yml.
      Work in progress is the plain list below. Tab counts are filled in automatically. -->
 
 ::: {.panel-tabset .research-tabs}
@@ -21,6 +25,11 @@ listing:
 ## Publications
 
 ::: {#publications}
+:::
+
+## Grants
+
+::: {#grants}
 :::
 
 ## Working Papers

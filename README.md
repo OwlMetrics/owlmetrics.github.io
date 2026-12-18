@@ -10,7 +10,8 @@ Source for Fu Ouyang's academic website, built with [Quarto](https://quarto.org)
 | Research page layout | `research.qmd` |
 | Publications | `papers/publications.yml` |
 | Working papers | `papers/working-papers.yml` |
-| Paper entry template | `papers/paper.ejs` |
+| Grants | `papers/grants.yml` |
+| Paper entry template | `papers/paper.ejs` (grants: `papers/grant.ejs`) |
 | Work in progress | bottom of `research.qmd` |
 | Teaching page layout, earlier teaching list | `teaching.qmd` |
 | Current / previous courses | `courses/current.yml`, `courses/previous.yml` |
@@ -20,7 +21,7 @@ Source for Fu Ouyang's academic website, built with [Quarto](https://quarto.org)
 
 Edit a file on GitHub (pencil icon) or locally, commit to `main`, and the site rebuilds in about a minute.
 
-To add a paper, copy an entry in `papers/publications.yml` or `papers/working-papers.yml` and edit the fields (`title`, `url`, `coauthors`, `journal` + `cite` or `status` + `status_journal`, `links`, `abstract`). Entries appear in the order listed. Use plain text and Unicode (e.g. “ ” – L₁); HTML tags are not rendered in these fields.
+To add a paper, copy an entry in `papers/publications.yml` or `papers/working-papers.yml` and edit the fields (`title`, `url`, `coauthors`, `journal` + `cite` or `status` + `status_journal`, `links`, `abstract`). Entries appear in the order listed. To add a grant, copy the entry in `papers/grants.yml` (`title`, `coauthors`, `scheme`, `scheme_full`, `funder`, `year`, `duration`, `status`, `links`, `summary`); change `status` from Awarded to Ongoing to Completed as the project progresses. Use plain text and Unicode (e.g. “ ” – L₁); HTML tags are not rendered in these fields.
 
 Collapsible entries on the Teaching and Resources pages are `<details class="collapse-item">` blocks; copy an existing one to add a new entry. Leave a blank line after `<div class="collapse-body">` and before `</div>` so the Markdown inside is rendered.
 

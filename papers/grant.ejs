@@ -2,7 +2,7 @@
 <% for (const item of items) { const uid = 'sum-' + Math.random().toString(36).slice(2, 9); %>
 <article class="paper grant" <%= metadataAttrs(item) %>>
 <div class="paper-title"><% if (item.url) { %><a href="<%= item.url %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></div>
-<% if (item.coauthors) { %><div class="paper-authors"><%= item.coauthors %></div><% } %>
+<% const inv = item.investigators || []; if (inv.length) { %><div class="paper-authors">with <% inv.forEach(function (p, k) { %><% if (k > 0) { %><%= k === inv.length - 1 ? (inv.length > 2 ? ', and ' : ' and ') : ', ' %><% } %><% if (p.url) { %><a href="<%= p.url %>"><%= p.name %></a><% } else { %><%= p.name %><% } %><% }); %></div><% } else if (item.coauthors) { %><div class="paper-authors"><%= item.coauthors %></div><% } %>
 <% if (item.scheme) { %><div class="paper-venue"><em><%= item.scheme %></em><% if (item.funder) { %>, <%= item.funder %><% } %></div><% } %>
 <% if ((item.links && item.links.length) || item.summary) { %><div class="paper-links"><% for (const l of (item.links || [])) { %><a class="pill" href="<%= l.url %>"><%= l.label %></a><% } %><% if (item.summary) { %><button type="button" class="pill pill-toggle" aria-expanded="false" aria-controls="<%= uid %>">Summary</button><% } %></div><% } %>
 <% if (item.summary) { %><div class="paper-abstract" id="<%= uid %>" hidden><p><%= item.summary %></p><% if (item.duration) { %><p class="grant-meta">Duration: <%= item.duration %></p><% } %></div><% } %>

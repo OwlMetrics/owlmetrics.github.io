@@ -1,9 +1,12 @@
 # Research grants, newest first. Each entry:
-#   title, url (optional project page), coauthors (co-investigators, "with ..."),
+#   title, url (optional project page),
+#   investigators (co-investigators: name + optional url; shown as "with A and B"),
 #   scheme (full scheme name), funder, duration (shown under Summary, e.g. "January–June 2027"),
 #   links (label + url, e.g. policy brief, code), summary
 - title: "Smarter Funding, Better Scheduling: Productive Community Transport for Older People"
-  coauthors: "with Xiaolin Gong"
+  investigators:
+    - name: "Xiaolin Gong"
+      url: https://about.uq.edu.au/experts/54761
   scheme: "2026 Productivity Challenge: Collaboration Research Grants for Operational Research, Systems Engineering and Other Fields"
   funder: "Faculty of Engineering, Architecture and Information Technology, The University of Queensland"
   duration: "January–June 2027"
